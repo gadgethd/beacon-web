@@ -51,6 +51,7 @@ const UKMESH: Theme = {
     "--palette-text-bright": "var(--ukmesh-text)",
     "--palette-text-normal": "var(--ukmesh-muted)",
     "--palette-text-muted": "var(--ukmesh-muted)",
+    "--palette-text-dim": "var(--ukmesh-muted)",
   },
 };
 
